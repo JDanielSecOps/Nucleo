@@ -62,8 +62,8 @@ Nucleo is a minimalistic todo/note taking application for multiple operating sys
 
 ## Installation
 
-1. Download the executable for the relevant operating system from <a href="">releases</a>
-2. run the following commands
+1. Download the executable for the relevant operating system from the latest <a href="https://github.com/JDanielSecOps/Nucleo/releases/tag/v1.0">releases</a>
+2. run the following commands for
 
 ### Windows
 
