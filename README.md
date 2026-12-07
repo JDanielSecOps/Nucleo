@@ -8,7 +8,7 @@ Nucleo is a minimalistic todo/note taking application for multiple operating sys
 ## Tech Stack 
 
 * For the user-interface : Ratatui
-* For stroing data : Sqlite Database
+* For storing data : Sqlite Database
 * For core functionalities like (file handling , etc) : Rust
 
 ## Contents :
