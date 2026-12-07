@@ -44,7 +44,7 @@ Nucleo is a minimalistic todo/note taking application for multiple operating sys
     │   └── update_screen.rs
     ├── components.rs
     ├── database            
-    │   ├── actions.rs          -> database actions for CRUD Operations
+    │   ├── actions.rs          -> database actions for CRUD operations
     │   └── schema.rs           -> database schema
     ├── database.rs
     ├── main.rs
