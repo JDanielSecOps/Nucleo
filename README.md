@@ -78,22 +78,36 @@ Nucleo is a minimalistic todo/note taking application for multiple operating sys
 
 ```text
     
-    chmox +x nucleo
-    ./nucleo
+    chmod +x nucleo
+    mv nucleo ~/.local/bin
+    nucleo
 
 ```
 
-### Mac OS
-
-
+### Mac Os
 
 ```text
 
-    ./nucleo
+    no testing done here (so cannot add instructions)
+    kindly git clone the repo and build the executable 
+    according to your apple os
 
 ```
 
 3. enjoy ;)
+
+## Note
+
+the database will be present in the following locations for the different operating systems
+
+
+
+| Platform |	Value |	Example |
+| --       | --       | --      |
+|Linux	   | $XDG_DATA_HOME or $HOME/.local/share |/home/alice/.local/share/nucleo/note.db |
+|macOS	   | $HOME/Library/Application Support	|/Users/Alice/Library/Application Support/nucleo/note.db |
+|Windows   | {FOLDERID_LocalAppData}	|C:\Users\Alice\AppData\Local\nucleo\note.db |
+
 
 ## Contributions
 
