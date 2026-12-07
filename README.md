@@ -98,11 +98,11 @@ Nucleo is a minimalistic todo/note taking application for multiple operating sys
 
 ## Note
 
-the database will be present in the following locations for the different operating systems
+the database will be present in the following locations for the given operating systems
 
 
 
-| Platform |	Value |	Example |
+| Platform |	Value |	Location |
 | --       | --       | --      |
 |Linux	   | $XDG_DATA_HOME or $HOME/.local/share |/home/alice/.local/share/nucleo/note.db |
 |macOS	   | $HOME/Library/Application Support	|/Users/Alice/Library/Application Support/nucleo/note.db |
