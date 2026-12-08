@@ -23,9 +23,9 @@ Nucleo is a minimalistic todo/note taking application for multiple operating sys
 └── src
     ├── components      
     │   ├── new_screen
-│   │   ├── components.rs       -> consists of the ui components of the screen
-│   │   ├── events.rs           -> consists of the events supposed to take place duing a button press
-│   │   └── screen.rs           -> defines the layout of the screen
+    │   ├── components.rs       -> consists of the ui components of the screen
+    │   ├── events.rs           -> consists of the events supposed to take place duing a button press
+    │   └── screen.rs           -> defines the layout of the screen
     │   ├── new_screen.rs
     │   ├── notes_screen
     │   │   ├── components.rs
