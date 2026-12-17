@@ -8,7 +8,7 @@ edition = "2024"
 
 [dependencies]
 chrono = "0.4.45"
-chrono-tz="0.4"
+chrono-tz="0.10"
 color-eyre = "0.6.5"
 crossterm = "0.29.0"
 dirs = "7.0.0"
